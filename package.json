@@ -1,0 +1,10 @@
+{
+    "name":"recipefinder",
+    "version":"1.0.0",
+    "scripts": {
+        "main":"script.js",
+        "start": "node script.js"
+        
+
+    }
+}
